@@ -4,7 +4,7 @@ Before including tmrr.php in you code you need to execute **ob_start()** functio
 This is necessary to get variable based approach.
 
 
-**$tmrr_process** variable is a simple array of elements, first element is our method, there are three of them:
+**$tmrr_process** variable is a simple array of elements, first element is our argument, there are three of them:
 
 **e** — To extract hashes from .torrents.
 
