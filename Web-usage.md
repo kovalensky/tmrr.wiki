@@ -1,4 +1,4 @@
-Despite the fact that TMRR was conceived as a console application, it is perfectly optimized for the web environment as separate application and capable of giving rich information dumps. Minimal PHP version — 5.6
+Despite the fact that TMRR was conceived as a console application, it is perfectly optimized for the web environment as separate application and capable of giving rich information dumps. Minimal PHP version — 5.6.
 
 **ob_start()** function in the starting area of your code.
 This is necessary to get variable based approach.
