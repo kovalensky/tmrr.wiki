@@ -6,7 +6,7 @@ This is necessary to get variable based approach.
 
 **$tmrr_process** variable is a simple array of elements, first element is our argument, there are three of them:
 
-**e** — To extract hashes from .torrents.
+**e** — To extract hashes from .torrents. Great if you're running a tracker, DHT indexing service.
 
 **c** — To compare torrents for duplicates files, not recommended to use with big files in production, since finding duplicates inside many files can be time consuming.
 
