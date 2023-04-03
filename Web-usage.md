@@ -20,7 +20,7 @@ Example:
 ```
 	ob_start(); 
 
-	$tmrr_process = ["e", "file1.torrent", "./somefolder/file2.torrent"];
+	$tmrr_process = ["e", "file1.torrent", "./somefolder/file2.torrent", $_GET["file3_location"]];
 	
 	include("tmrr.php");
 	
