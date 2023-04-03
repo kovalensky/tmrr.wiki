@@ -1,7 +1,8 @@
-Despite the fact that TMRR was conceived as a console application, it is perfectly adapted for the web environment and capable of giving information dumps with ease.
+Despite the fact that TMRR was conceived as a console application, it is perfectly optimized for the web environment and capable of giving information dumps.
 
 Before including tmrr.php in you code you need to execute **ob_start()** function in the starting area of your code.
 This is necessary to get variable based approach.
+
 
 **$tmrr_process** variable is a simple array of elements, first element is our method, there are three of them:
 
