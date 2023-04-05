@@ -8,7 +8,7 @@ This is necessary to get variable based approach.
 
 **e** — To extract hashes from .torrents. Great if you're running a tracker, DHT indexing service.
 
-**c** — To compare torrents for duplicates files, not recommended to use with big files in production, since finding duplicates inside many files can be time consuming.
+**d** — To compare torrents for duplicates files, not recommended to use with big files in production, since finding duplicates inside many files can be time consuming.
 
 **r** — To calculate hashes of raw files.
 
