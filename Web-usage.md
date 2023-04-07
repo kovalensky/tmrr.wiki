@@ -10,7 +10,7 @@ This is necessary to get variable based approach.
 
 **d** — To compare torrents for duplicates files, not recommended to use with big files in production, since finding duplicates inside many files can be time consuming.
 
-**r** — To calculate hashes of raw files.
+**c** — To calculate hashes of raw files.
 
 The rest of all elements are our files' locations.
 
